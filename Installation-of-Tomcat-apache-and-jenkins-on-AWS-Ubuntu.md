@@ -1,4 +1,4 @@
-1. download tomcat apache
+1. download tomcat tar.gz file using using command wget
 2. tar -xvzf apache....
 3. Go to bin folder and run ./start.sh command
 4. tomcat will be started can be accessed at lpublic ip address:8080 port
